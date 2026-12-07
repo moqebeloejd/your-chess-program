@@ -1,0 +1,15 @@
+# The public repo holds the app only.
+chess-app-handover.md
+*handover*.md
+lichess_token.txt
+*token*.txt
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+.claude/
+supabase/.temp/
+supabase/.branches/
+.DS_Store
+Thumbs.db

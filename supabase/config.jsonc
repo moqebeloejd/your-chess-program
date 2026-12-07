@@ -1,0 +1,11 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  // Only these settings are managed from here; everything else stays as set in the dashboard.
+  "project_id": "your-chess-program",
+  "auth": {
+    // Accounts are created by the owner, so nobody can sign themselves up.
+    "enable_signup": false,
+    "site_url": "https://moqebeloejd.github.io/your-chess-program/",
+    "additional_redirect_urls": ["http://localhost:5181/"]
+  }
+}

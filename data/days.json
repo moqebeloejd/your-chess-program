@@ -1,0 +1,7409 @@
+{
+ "version": "2026-12-07",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "The map",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/LgiHtjeH",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Read “The map” in today's plan chapter: three stages, seven sections, four “where” questions",
+     "minutes": 15,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Open the seven section overviews in the Lichess Opening study, one after the other: see the first moves of each section",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/WVN7sc9A/5AlELlyX"
+      },
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/WVN7sc9A/JMUGO7hU"
+      },
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/WVN7sc9A/Dvo98Jtw"
+      },
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/WVN7sc9A/PvGyImv0"
+      },
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/WVN7sc9A/s0fYlHmv"
+      },
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/WVN7sc9A/heyqi2kh"
+      },
+      {
+       "label": "Chapter 25",
+       "url": "https://lichess.org/study/WVN7sc9A/W4Plz2rl"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Sign in to Lichess on your own account and open your class page",
+     "minutes": 5,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/class"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Open Games A: the main road",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/VykSU0QB",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Ruy Lopez main line to 5...Be7, as White and as Black: say the reason for each move",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/WVN7sc9A/5AlELlyX"
+      },
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/WVN7sc9A/erRQqqPp"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Its structure from both sides: W03 (you are White) and B01 (you are Black). Read the breaks for each side",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/TgFf2096/2NwK4kPE"
+      },
+      {
+       "label": "Chapter 8",
+       "url": "https://lichess.org/study/TgFf2096/5mQYagcO"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W03 out from its starting position: once against the computer, or set it up at home and play it against your sister (swap sides halfway)",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1B1P1N2/PPP2PPP/RNBQ1RK1%20w%20kq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Lichess game",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/GqwZlJ4p",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess: 15 minutes + 10 seconds a move",
+     "minutes": 35,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    },
+    {
+     "text": "Open the game, request the computer analysis, press “Learn from your mistakes”, then answer the four “where” questions about it",
+     "minutes": 20,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Open Games B: the side roads",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/q342hU3N",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Italian, Four Knights and Petrov: where each one leaves the main road",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 3",
+       "url": "https://lichess.org/study/WVN7sc9A/8UGhRYiH"
+      },
+      {
+       "label": "Chapter 4",
+       "url": "https://lichess.org/study/WVN7sc9A/aLy4Hj3a"
+      },
+      {
+       "label": "Chapter 5",
+       "url": "https://lichess.org/study/WVN7sc9A/vyQ801KX"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "The section's other structures: look at each board and read the first two lines",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/TgFf2096/beVWp213"
+      },
+      {
+       "label": "Chapter 3",
+       "url": "https://lichess.org/study/TgFf2096/F0rGXHBf"
+      },
+      {
+       "label": "Chapter 4",
+       "url": "https://lichess.org/study/TgFf2096/qWT71gMJ"
+      },
+      {
+       "label": "Chapter 5",
+       "url": "https://lichess.org/study/TgFf2096/scg2QCNV"
+      },
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/TgFf2096/E5nNj4UL"
+      },
+      {
+       "label": "Chapter 7",
+       "url": "https://lichess.org/study/TgFf2096/x6JrvJmr"
+      },
+      {
+       "label": "Chapter 9",
+       "url": "https://lichess.org/study/TgFf2096/A5UwXdOG"
+      },
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/TgFf2096/rWIK4PNS"
+      },
+      {
+       "label": "Chapter 11",
+       "url": "https://lichess.org/study/TgFf2096/dtI03vA8"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Endgame: mate with king and queen (C01) and with king and rook (C02). Mate the computer twice with each",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/DgZTNjR1/OwZ1P7fu"
+      },
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/DgZTNjR1/MczgvfA0"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Home game",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/ko0KUTIN",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister: 25 minutes + 10 seconds a move, with a clock, no scoresheet. Play your normal openings: you will both be in the Open Games.",
+     "minutes": 70,
+     "links": [],
+     "kind": "game"
+    },
+    {
+     "text": "Each of you shows the other one moment you would now play differently, then answer the four “where” questions about it",
+     "minutes": 15,
+     "links": [],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Sicilian A: the main road",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/NRGClKic",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Open Sicilian: the Najdorf and Classical main lines, as White",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/WVN7sc9A/Dvo98Jtw"
+      },
+      {
+       "label": "Chapter 11",
+       "url": "https://lichess.org/study/WVN7sc9A/l4cm29Rd"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Its structure: W02, Najdorf Type II (the Boleslavsky hole)",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 13",
+       "url": "https://lichess.org/study/TgFf2096/PrHH3uWe"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W02 out from its starting position: once against the computer, or set it up at home and play it against your sister (swap sides halfway)",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/1p3ppp/p2p1n2/4p3/3NP3/2N1B3/PPP2PPP/R2QKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Sicilian B: the side roads",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/sB1bCCIp",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "2...e6 (Taimanov, Kan, Scheveningen) and 2...Nc6 (Rossolimo)",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 12",
+       "url": "https://lichess.org/study/WVN7sc9A/YQBCUU1E"
+      },
+      {
+       "label": "Chapter 13",
+       "url": "https://lichess.org/study/WVN7sc9A/SRYNo06j"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "The section's other structures: W01 Scheveningen, W07 Dragon, W09 Taimanov and Kan",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 12",
+       "url": "https://lichess.org/study/TgFf2096/gGCLuTdo"
+      },
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/TgFf2096/NG99DFIO"
+      },
+      {
+       "label": "Chapter 15",
+       "url": "https://lichess.org/study/TgFf2096/g7ymWjIe"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Endgame: catch the pawn by stepping into its square (C03); take the opposition in front of your pawn (C04)",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 3",
+       "url": "https://lichess.org/study/DgZTNjR1/Gwx5NUN1"
+      },
+      {
+       "label": "Chapter 4",
+       "url": "https://lichess.org/study/DgZTNjR1/IopUx6yB"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Lichess game",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/HpELQ8JG",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess: 15 minutes + 10 seconds a move",
+     "minutes": 35,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    },
+    {
+     "text": "Open the game, request the computer analysis, press “Learn from your mistakes”, then answer the four “where” questions about it",
+     "minutes": 20,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Indian Defences A: the main road",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/hzMDksnX",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Queen's Gambit Declined main line, as Black",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/WVN7sc9A/JMUGO7hU"
+      },
+      {
+       "label": "Chapter 7",
+       "url": "https://lichess.org/study/WVN7sc9A/DYBa9SD0"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Its structure: B03, the Queen's Gambit Declined formation",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 17",
+       "url": "https://lichess.org/study/TgFf2096/un4CRVam"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play B03 out from its starting position: once against the computer, or set it up at home and play it against your sister (swap sides halfway)",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/ppp1bppp/4pn2/3p4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R%20b%20KQ%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Home game",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/1RkefUjq",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister: 25 minutes + 10 seconds a move, with a clock, no scoresheet. Sparring: the one with Black plays the Sicilian (Najdorf main line) instead of 1...e5, so White practises the Open Sicilian.",
+     "minutes": 70,
+     "links": [],
+     "kind": "game"
+    },
+    {
+     "text": "Each of you shows the other one moment you would now play differently, then answer the four “where” questions about it",
+     "minutes": 15,
+     "links": [],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Indian Defences B: the side roads",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/m6pPJKrH",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Nimzo-Indian and 2.Nf3 lines (London, Colle)",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 8",
+       "url": "https://lichess.org/study/WVN7sc9A/VImEbHai"
+      },
+      {
+       "label": "Chapter 9",
+       "url": "https://lichess.org/study/WVN7sc9A/89GGgusE"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "The section's other structures: B02 Open Catalan, B05 Carlsbad, B06 Closed Catalan, B09",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/TgFf2096/EZjOou6N"
+      },
+      {
+       "label": "Chapter 18",
+       "url": "https://lichess.org/study/TgFf2096/zKngaATn"
+      },
+      {
+       "label": "Chapter 19",
+       "url": "https://lichess.org/study/TgFf2096/Oj6m3Cn2"
+      },
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/TgFf2096/PN3yDngo"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Endgame: hold the draw with the opposition (C05); reach the corner against the rook's pawn (C06)",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 5",
+       "url": "https://lichess.org/study/DgZTNjR1/oqznxqUA"
+      },
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/DgZTNjR1/1vEV2BdG"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "French A: the main road",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/gzLnv1L0",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "French Classical main line, as White",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/WVN7sc9A/s0fYlHmv"
+      },
+      {
+       "label": "Chapter 17",
+       "url": "https://lichess.org/study/WVN7sc9A/jd2tb0rt"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Its structure: W05, the French advance chain",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 21",
+       "url": "https://lichess.org/study/TgFf2096/q1SFIQ8I"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W05 out from its starting position: once against the computer, or set it up at home and play it against your sister (swap sides halfway)",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/pp1n1ppp/4p3/2ppP3/3P1P2/2N5/PPP3PP/R1BQKBNR%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Lichess game",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/vxInCwE7",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess: 15 minutes + 10 seconds a move",
+     "minutes": 35,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    },
+    {
+     "text": "Open the game, request the computer analysis, press “Learn from your mistakes”, then answer the four “where” questions about it",
+     "minutes": 20,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Light day",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/2c1bp0ut",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Lichess puzzles: mix",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/training/mix"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Home game",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/HP9gIEMx",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister: 25 minutes + 10 seconds a move, with a clock, no scoresheet. Sparring: the one with Black plays the French (Classical main line), so White practises against it.",
+     "minutes": 70,
+     "links": [],
+     "kind": "game"
+    },
+    {
+     "text": "Each of you shows the other one moment you would now play differently, then answer the four “where” questions about it",
+     "minutes": 15,
+     "links": [],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "French B: the side roads",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/j5Qqkuf6",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Winawer and Rubinstein",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 18",
+       "url": "https://lichess.org/study/WVN7sc9A/LwQN6ctr"
+      },
+      {
+       "label": "Chapter 19",
+       "url": "https://lichess.org/study/WVN7sc9A/r3cFPAmU"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "The section's other structures: W10 French Type II, W14 Caro-Kann formation",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 22",
+       "url": "https://lichess.org/study/TgFf2096/Fjxfb4Ea"
+      },
+      {
+       "label": "Chapter 23",
+       "url": "https://lichess.org/study/TgFf2096/QeHuR1DR"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Endgame: create an outside passed pawn (C07). Win it against the computer twice",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 7",
+       "url": "https://lichess.org/study/DgZTNjR1/RkqdqlzU"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Caro-Kann: main road and side roads",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/mGKKLxh2",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Caro-Kann Advance: 3...Bf5 and 3...c5",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/WVN7sc9A/PvGyImv0"
+      },
+      {
+       "label": "Chapter 15",
+       "url": "https://lichess.org/study/WVN7sc9A/raFq0x4y"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Its structure is W05 again, with Black's pawn on c6 instead of c5: compare the breaks",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 21",
+       "url": "https://lichess.org/study/TgFf2096/q1SFIQ8I"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Endgame: build a bridge with your rook (C08, the Lucena position). Win it against the computer twice",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 8",
+       "url": "https://lichess.org/study/DgZTNjR1/084D8dxD"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Lichess game",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/V1vGc2w1",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess: 15 minutes + 10 seconds a move",
+     "minutes": 35,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    },
+    {
+     "text": "Open the game, request the computer analysis, press “Learn from your mistakes”, then answer the four “where” questions about it",
+     "minutes": 20,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Light day",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/5sXkbuAD",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Replay the seven section overviews without stopping",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/WVN7sc9A/5AlELlyX"
+      },
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/WVN7sc9A/JMUGO7hU"
+      },
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/WVN7sc9A/Dvo98Jtw"
+      },
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/WVN7sc9A/PvGyImv0"
+      },
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/WVN7sc9A/s0fYlHmv"
+      },
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/WVN7sc9A/heyqi2kh"
+      },
+      {
+       "label": "Chapter 25",
+       "url": "https://lichess.org/study/WVN7sc9A/W4Plz2rl"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Home game: tournament rehearsal",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/vWylJvK6",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister: 25 minutes + 10 seconds a move, with a clock, no scoresheet. Play it like a tournament game: shake hands, press the clock with the hand that moved, stay at the board.",
+     "minutes": 70,
+     "links": [],
+     "kind": "game"
+    },
+    {
+     "text": "Each of you shows the other one moment you would now play differently, then answer the four “where” questions about it",
+     "minutes": 15,
+     "links": [],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Against 1.Nf3: main road and side roads",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/F1CN4ZgL",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "1.Nf3 d5: the double fianchetto, the Réti, 2.e3, and 2.d4 into the Indian Defences",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/WVN7sc9A/heyqi2kh"
+      },
+      {
+       "label": "Chapter 21",
+       "url": "https://lichess.org/study/WVN7sc9A/RBChZOcL"
+      },
+      {
+       "label": "Chapter 22",
+       "url": "https://lichess.org/study/WVN7sc9A/vRL0WYZw"
+      },
+      {
+       "label": "Chapter 23",
+       "url": "https://lichess.org/study/WVN7sc9A/ustX0UIg"
+      },
+      {
+       "label": "Chapter 24",
+       "url": "https://lichess.org/study/WVN7sc9A/tVK4EHRR"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "The section's structures: B10 to B13",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 24",
+       "url": "https://lichess.org/study/TgFf2096/0jVZyrQV"
+      },
+      {
+       "label": "Chapter 25",
+       "url": "https://lichess.org/study/TgFf2096/w8HXxhax"
+      },
+      {
+       "label": "Chapter 26",
+       "url": "https://lichess.org/study/TgFf2096/e9YZrJ6i"
+      },
+      {
+       "label": "Chapter 27",
+       "url": "https://lichess.org/study/TgFf2096/YyI5DhQ0"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Endgame: defend from the third rank (C09, Philidor); put the rook behind the passed pawn (C10)",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 9",
+       "url": "https://lichess.org/study/DgZTNjR1/7Ocd9NLI"
+      },
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/DgZTNjR1/K4A0b9iT"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "English, and the whole map",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/PZkzhisG",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "1.c4 Nf6: the King's English and the routes into sections 2 and 6",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 25",
+       "url": "https://lichess.org/study/WVN7sc9A/W4Plz2rl"
+      },
+      {
+       "label": "Chapter 26",
+       "url": "https://lichess.org/study/WVN7sc9A/DPJ31MDc"
+      },
+      {
+       "label": "Chapter 27",
+       "url": "https://lichess.org/study/WVN7sc9A/0TO3gDLa"
+      },
+      {
+       "label": "Chapter 28",
+       "url": "https://lichess.org/study/WVN7sc9A/N948w72p"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Its structures are ones you know: B10 and B01",
+     "minutes": 5,
+     "links": [
+      {
+       "label": "Chapter 24",
+       "url": "https://lichess.org/study/TgFf2096/0jVZyrQV"
+      },
+      {
+       "label": "Chapter 8",
+       "url": "https://lichess.org/study/TgFf2096/5mQYagcO"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Endgame: stop the pawn before its king arrives (C11)",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 11",
+       "url": "https://lichess.org/study/DgZTNjR1/mU1gNRhJ"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "The whole map: one main line from each section, both colours, from memory",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/WVN7sc9A/5AlELlyX"
+      },
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/WVN7sc9A/JMUGO7hU"
+      },
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/WVN7sc9A/Dvo98Jtw"
+      },
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/WVN7sc9A/PvGyImv0"
+      },
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/WVN7sc9A/s0fYlHmv"
+      },
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/WVN7sc9A/heyqi2kh"
+      },
+      {
+       "label": "Chapter 25",
+       "url": "https://lichess.org/study/WVN7sc9A/W4Plz2rl"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Lichess game",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/l5hyfDqf",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess: 15 minutes + 10 seconds a move",
+     "minutes": 35,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    },
+    {
+     "text": "Open the game, request the computer analysis, press “Learn from your mistakes”, then answer the four “where” questions about it",
+     "minutes": 20,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "pass": "1",
+   "week": null,
+   "label": "",
+   "title": "Rest and get ready",
+   "planChapter": "https://lichess.org/study/dzXs7Ia9/vkcc9wrj",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Read what your “where” answers say: which stage cost you the most points this holiday?",
+     "minutes": 10,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Pack: pens, water, snacks, the signed forms. Early night",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "pass": "2",
+   "week": 0,
+   "label": "After the tournament",
+   "title": "Your tournament games 1",
+   "planChapter": "https://lichess.org/study/XYdcSm63/A8UWsgaP",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Go through two of your tournament games with the four “where” questions; write down the moment each game turned",
+     "minutes": 30,
+     "links": [],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "pass": "2",
+   "week": 0,
+   "label": "After the tournament",
+   "title": "Your tournament games 2",
+   "planChapter": "https://lichess.org/study/XYdcSm63/Z0EjKSGR",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Go through your other tournament games the same way",
+     "minutes": 30,
+     "links": [],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "pass": "2",
+   "week": 0,
+   "label": "After the tournament",
+   "title": "Your tournament games 3",
+   "planChapter": "https://lichess.org/study/XYdcSm63/kernsgE8",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Count your answers: which stage cost you the most points? Keep this list for your Sunday games",
+     "minutes": 30,
+     "links": [],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "pass": "2",
+   "week": 1,
+   "label": "Round 1 · Open Games, as White · W03",
+   "title": "W03: game",
+   "planChapter": "https://lichess.org/study/XYdcSm63/72bQj7yM",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "pass": "2",
+   "week": 1,
+   "label": "Round 1 · Open Games, as White · W03",
+   "title": "W03: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/XYdcSm63/GlXsjgC3",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W03. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/WVN7sc9A/erRQqqPp"
+      },
+      {
+       "label": "Chapter 3",
+       "url": "https://lichess.org/study/WVN7sc9A/8UGhRYiH"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W03: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/TgFf2096/2NwK4kPE"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "pass": "2",
+   "week": 1,
+   "label": "Round 1 · Open Games, as White · W03",
+   "title": "W03: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/XYdcSm63/FpmCaYVj",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W03 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1B1P1N2/PPP2PPP/RNBQ1RK1%20w%20kq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W03 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/iT81qPpp"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "pass": "2",
+   "week": 1,
+   "label": "Round 1 · Open Games, as White · W03",
+   "title": "W03: puzzles and threats",
+   "planChapter": "https://lichess.org/study/XYdcSm63/0Z9kIzHN",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W03 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/iT81qPpp"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "pass": "2",
+   "week": 1,
+   "label": "Round 1 · Open Games, as White · W03",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/XYdcSm63/TZfZVDRd",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Endgame theory C12: Hold the corner against the wrong bishop. Learn it, then play it out against the computer",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Chapter 12",
+       "url": "https://lichess.org/study/DgZTNjR1/WBIB8zCw"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "pass": "2",
+   "week": 2,
+   "label": "Round 1 · Open Games, as Black · B01",
+   "title": "B01: game",
+   "planChapter": "https://lichess.org/study/XYdcSm63/HmKkLaPA",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B01 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/5mQYagcO"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "pass": "2",
+   "week": 2,
+   "label": "Round 1 · Open Games, as Black · B01",
+   "title": "B01: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/XYdcSm63/ZYnltT0r",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B01. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/WVN7sc9A/erRQqqPp"
+      },
+      {
+       "label": "Chapter 3",
+       "url": "https://lichess.org/study/WVN7sc9A/8UGhRYiH"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B01: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 8",
+       "url": "https://lichess.org/study/TgFf2096/5mQYagcO"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "pass": "2",
+   "week": 2,
+   "label": "Round 1 · Open Games, as Black · B01",
+   "title": "B01: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/XYdcSm63/qr4EoFsv",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B01 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B01 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/O03K3lfO"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "pass": "2",
+   "week": 2,
+   "label": "Round 1 · Open Games, as Black · B01",
+   "title": "B01: puzzles and threats",
+   "planChapter": "https://lichess.org/study/XYdcSm63/wrdOhPz4",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B01 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/O03K3lfO"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "pass": "2",
+   "week": 2,
+   "label": "Round 1 · Open Games, as Black · B01",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/XYdcSm63/KVFMBneL",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Endgame theory C13: Stop the pawn with the knight. Learn it, then play it out against the computer",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Chapter 13",
+       "url": "https://lichess.org/study/DgZTNjR1/i3SzWC0Q"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "pass": "2",
+   "week": 3,
+   "label": "Round 1 · Sicilian · W01",
+   "title": "W01: game",
+   "planChapter": "https://lichess.org/study/XYdcSm63/tyYIV37w",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "pass": "2",
+   "week": 3,
+   "label": "Round 1 · Sicilian · W01",
+   "title": "W01: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/2D4N7Z39",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W01. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 12",
+       "url": "https://lichess.org/study/WVN7sc9A/YQBCUU1E"
+      },
+      {
+       "label": "Chapter 11",
+       "url": "https://lichess.org/study/WVN7sc9A/l4cm29Rd"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W01: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 12",
+       "url": "https://lichess.org/study/TgFf2096/gGCLuTdo"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "pass": "2",
+   "week": 3,
+   "label": "Round 1 · Sicilian · W01",
+   "title": "W01: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/z2aKypTH",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W01 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqkb1r/pp3ppp/2nppn2/6B1/3NP3/2N5/PPP2PPP/R2QKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W01 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/9NxvOaVa"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "pass": "2",
+   "week": 3,
+   "label": "Round 1 · Sicilian · W01",
+   "title": "W01: puzzles and threats",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/tCkcLpTi",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W01 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/9NxvOaVa"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "pass": "2",
+   "week": 3,
+   "label": "Round 1 · Sicilian · W01",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/uQMZcn7E",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Endgame theory C14: Know that one minor piece cannot mate. Learn it, then play it out against the computer",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/DgZTNjR1/Gc91PeOV"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "pass": "2",
+   "week": 4,
+   "label": "Round 1 · Indian Defences · B02",
+   "title": "B02: game",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/yiMOiVNh",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B02 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/EZjOou6N"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "pass": "2",
+   "week": 4,
+   "label": "Round 1 · Indian Defences · B02",
+   "title": "B02: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/oJkZEGKQ",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B02. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 7",
+       "url": "https://lichess.org/study/WVN7sc9A/DYBa9SD0"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B02: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/TgFf2096/EZjOou6N"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "pass": "2",
+   "week": 4,
+   "label": "Round 1 · Indian Defences · B02",
+   "title": "B02: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/l3NJZmls",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B02 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/ppp1bppp/4pn2/8/2pP4/5NP1/PP2PPBP/RNBQ1RK1%20w%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B02 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/eMd3kCMY"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "pass": "2",
+   "week": 4,
+   "label": "Round 1 · Indian Defences · B02",
+   "title": "B02: puzzles and threats",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/3yjTBPSG",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B02 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/eMd3kCMY"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "pass": "2",
+   "week": 4,
+   "label": "Round 1 · Indian Defences · B02",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/xUBy5r6W",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Endgame theory C15: Blockade on the colour the other bishop cannot reach. Learn it, then play it out against the computer",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Chapter 15",
+       "url": "https://lichess.org/study/DgZTNjR1/WI9vjTfH"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "pass": "2",
+   "week": 5,
+   "label": "Round 1 · French and Caro-Kann · W05",
+   "title": "W05: game",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/AUf471ac",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "pass": "2",
+   "week": 5,
+   "label": "Round 1 · French and Caro-Kann · W05",
+   "title": "W05: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/IOEEvttQ",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W05. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 17",
+       "url": "https://lichess.org/study/WVN7sc9A/jd2tb0rt"
+      },
+      {
+       "label": "Chapter 15",
+       "url": "https://lichess.org/study/WVN7sc9A/raFq0x4y"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W05: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 21",
+       "url": "https://lichess.org/study/TgFf2096/q1SFIQ8I"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "pass": "2",
+   "week": 5,
+   "label": "Round 1 · French and Caro-Kann · W05",
+   "title": "W05: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/lTTWRyXW",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W05 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/pp1n1ppp/4p3/2ppP3/3P1P2/2N5/PPP3PP/R1BQKBNR%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W05 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/ur39blzO"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "pass": "2",
+   "week": 5,
+   "label": "Round 1 · French and Caro-Kann · W05",
+   "title": "W05: puzzles and threats",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/Dm6vzn4a",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W05 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/ur39blzO"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "pass": "2",
+   "week": 5,
+   "label": "Round 1 · French and Caro-Kann · W05",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/FUqAC8NV",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Endgame theory C16: Blockade the pawn with your king. Learn it, then play it out against the computer",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/DgZTNjR1/T5m9HPvt"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "pass": "2",
+   "week": 6,
+   "label": "Round 1 · Against 1.Nf3 and 1.c4 · B10",
+   "title": "B10: game",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/7WtngKNA",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B10 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/0jVZyrQV"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-22",
+   "pass": "2",
+   "week": 6,
+   "label": "Round 1 · Against 1.Nf3 and 1.c4 · B10",
+   "title": "B10: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/hj26cdGl",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B10. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 21",
+       "url": "https://lichess.org/study/WVN7sc9A/RBChZOcL"
+      },
+      {
+       "label": "Chapter 26",
+       "url": "https://lichess.org/study/WVN7sc9A/DPJ31MDc"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B10: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 24",
+       "url": "https://lichess.org/study/TgFf2096/0jVZyrQV"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "pass": "2",
+   "week": 6,
+   "label": "Round 1 · Against 1.Nf3 and 1.c4 · B10",
+   "title": "B10: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/jMMpKshx",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B10 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bq1rk1/ppp2ppp/2n5/2bnp3/8/2NP1NP1/PP2PPBP/R1BQ1RK1%20b%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B10 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/L94jcZ2R"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "pass": "2",
+   "week": 6,
+   "label": "Round 1 · Against 1.Nf3 and 1.c4 · B10",
+   "title": "B10: puzzles and threats",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/Z6uUzxYX",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B10 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/L94jcZ2R"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "pass": "2",
+   "week": 6,
+   "label": "Round 1 · Against 1.Nf3 and 1.c4 · B10",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/wjcZGz2K",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Endgame theory C17: Defend against rook and bishop. Learn it, then play it out against the computer",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Chapter 17",
+       "url": "https://lichess.org/study/DgZTNjR1/dhAgZvJD"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-28",
+   "pass": "2",
+   "week": 7,
+   "label": "Round 2 · Open Games, as White · W04",
+   "title": "W04: game",
+   "planChapter": "https://lichess.org/study/NKe4UYWb/ckH74elQ",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-01",
+   "pass": "2",
+   "week": 7,
+   "label": "Round 2 · Open Games, as White · W04",
+   "title": "W04: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/O2yfCoDk",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W04. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/WVN7sc9A/erRQqqPp"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W04: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/TgFf2096/beVWp213"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-02",
+   "pass": "2",
+   "week": 7,
+   "label": "Round 2 · Open Games, as White · W04",
+   "title": "W04: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/RkXJtzvJ",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W04 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqkb1r/ppp2ppp/2pn4/4P3/8/5N2/PPP2PPP/RNBQ1RK1%20b%20kq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W04 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/sbHXc0Aj"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "pass": "2",
+   "week": 7,
+   "label": "Round 2 · Open Games, as White · W04",
+   "title": "W04: puzzles and threats",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/TRncoxcO",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W04 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/sbHXc0Aj"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-04",
+   "pass": "2",
+   "week": 7,
+   "label": "Round 2 · Open Games, as White · W04",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/fColRy03",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Endgame theory C18: Run to the corner the bishop does not control. Learn it, then play it out against the computer",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Chapter 18",
+       "url": "https://lichess.org/study/DgZTNjR1/kBpDtgMG"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-07",
+   "pass": "2",
+   "week": 8,
+   "label": "Round 2 · Open Games, as Black · B04",
+   "title": "B04: game",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/2Fy6JgwX",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B04 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/A5UwXdOG"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-08",
+   "pass": "2",
+   "week": 8,
+   "label": "Round 2 · Open Games, as Black · B04",
+   "title": "B04: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/N8qKJebV",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B04. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/WVN7sc9A/erRQqqPp"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B04: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 9",
+       "url": "https://lichess.org/study/TgFf2096/A5UwXdOG"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "pass": "2",
+   "week": 8,
+   "label": "Round 2 · Open Games, as Black · B04",
+   "title": "B04: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/lgOogAya",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B04 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/2p1bppp/p2p1n2/1p2p3/3PP3/1BP2N1P/PP3PP1/RNBQR1K1%20b%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B04 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/JLTMjUpx"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "pass": "2",
+   "week": 8,
+   "label": "Round 2 · Open Games, as Black · B04",
+   "title": "B04: puzzles and threats",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/jhwJeSRW",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B04 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/JLTMjUpx"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-11",
+   "pass": "2",
+   "week": 8,
+   "label": "Round 2 · Open Games, as Black · B04",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/kHvC1eXX",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Endgame theory C19: Win against the centre pawn on the seventh. Learn it, then play it out against the computer",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Chapter 19",
+       "url": "https://lichess.org/study/DgZTNjR1/X5JX3tEp"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "pass": "2",
+   "week": 9,
+   "label": "Round 2 · Sicilian · W02",
+   "title": "W02: game",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/b3PGY4ST",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-15",
+   "pass": "2",
+   "week": 9,
+   "label": "Round 2 · Sicilian · W02",
+   "title": "W02: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/Hy9cIyAr",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W02. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 11",
+       "url": "https://lichess.org/study/WVN7sc9A/l4cm29Rd"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W02: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 13",
+       "url": "https://lichess.org/study/TgFf2096/PrHH3uWe"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-16",
+   "pass": "2",
+   "week": 9,
+   "label": "Round 2 · Sicilian · W02",
+   "title": "W02: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/mOQmwT5F",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W02 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/1p3ppp/p2p1n2/4p3/3NP3/2N1B3/PPP2PPP/R2QKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W02 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/AsuWDlYM"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "pass": "2",
+   "week": 9,
+   "label": "Round 2 · Sicilian · W02",
+   "title": "W02: puzzles and threats",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/3AkQo2ot",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W02 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/AsuWDlYM"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "pass": "2",
+   "week": 9,
+   "label": "Round 2 · Sicilian · W02",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/Qv9htd4W",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Endgame theory C20: Draw with the bishop's pawn on the seventh. Learn it, then play it out against the computer",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/DgZTNjR1/NN0LFXwL"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-21",
+   "pass": "2",
+   "week": 10,
+   "label": "Round 2 · Indian Defences · B03",
+   "title": "B03: game",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/LcDHKt8i",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B03 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/un4CRVam"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-22",
+   "pass": "2",
+   "week": 10,
+   "label": "Round 2 · Indian Defences · B03",
+   "title": "B03: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/HlGEyvkg",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B03. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 7",
+       "url": "https://lichess.org/study/WVN7sc9A/DYBa9SD0"
+      },
+      {
+       "label": "Chapter 9",
+       "url": "https://lichess.org/study/WVN7sc9A/89GGgusE"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B03: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 17",
+       "url": "https://lichess.org/study/TgFf2096/un4CRVam"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "pass": "2",
+   "week": 10,
+   "label": "Round 2 · Indian Defences · B03",
+   "title": "B03: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/XrDf2UKN",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B03 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/ppp1bppp/4pn2/3p4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R%20b%20KQ%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B03 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/cRDlvRPz"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-24",
+   "pass": "2",
+   "week": 10,
+   "label": "Round 2 · Indian Defences · B03",
+   "title": "B03: puzzles and threats",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/KcvIu7Fu",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B03 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/cRDlvRPz"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-25",
+   "pass": "2",
+   "week": 10,
+   "label": "Round 2 · Indian Defences · B03",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/oVtIDMSt",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW01, rook and minor-piece endings (White): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/y97GCRyl"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "pass": "2",
+   "week": 11,
+   "label": "Round 2 · French and Caro-Kann · W10",
+   "title": "W10: game",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/ukf7UUxF",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-29",
+   "pass": "2",
+   "week": 11,
+   "label": "Round 2 · French and Caro-Kann · W10",
+   "title": "W10: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/uoOfg8p3",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W10. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 18",
+       "url": "https://lichess.org/study/WVN7sc9A/LwQN6ctr"
+      },
+      {
+       "label": "Chapter 15",
+       "url": "https://lichess.org/study/WVN7sc9A/raFq0x4y"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W10: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 22",
+       "url": "https://lichess.org/study/TgFf2096/Fjxfb4Ea"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-30",
+   "pass": "2",
+   "week": 11,
+   "label": "Round 2 · French and Caro-Kann · W10",
+   "title": "W10: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/SuCdNn9S",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W10 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqkb1r/pp1n1ppp/2n1p3/3pP3/3N1P2/2N1B3/PPP3PP/R2QKB1R%20b%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W10 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/RhnpmWhn"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "pass": "2",
+   "week": 11,
+   "label": "Round 2 · French and Caro-Kann · W10",
+   "title": "W10: puzzles and threats",
+   "planChapter": "https://lichess.org/study/dPMyI56Y/DxRSjjxk",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W10 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/RhnpmWhn"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-01",
+   "pass": "2",
+   "week": 11,
+   "label": "Round 2 · French and Caro-Kann · W10",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/VguozjOn/Ac9pOCzg",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW01, rook and minor-piece endings (White): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/y97GCRyl"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-04",
+   "pass": "2",
+   "week": 12,
+   "label": "Round 2 · Against 1.Nf3 and 1.c4 · B11",
+   "title": "B11: game",
+   "planChapter": "https://lichess.org/study/VguozjOn/tbY4CV8X",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B11 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/w8HXxhax"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-05",
+   "pass": "2",
+   "week": 12,
+   "label": "Round 2 · Against 1.Nf3 and 1.c4 · B11",
+   "title": "B11: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/VguozjOn/Sf0OjJTO",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B11. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 21",
+       "url": "https://lichess.org/study/WVN7sc9A/RBChZOcL"
+      },
+      {
+       "label": "Chapter 24",
+       "url": "https://lichess.org/study/WVN7sc9A/tVK4EHRR"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B11: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 25",
+       "url": "https://lichess.org/study/TgFf2096/w8HXxhax"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-06",
+   "pass": "2",
+   "week": 12,
+   "label": "Round 2 · Against 1.Nf3 and 1.c4 · B11",
+   "title": "B11: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/VguozjOn/C9pwsk64",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B11 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/ppp1ppbp/5np1/3p4/3P4/5NP1/PPP1PPBP/RNBQ1RK1%20w%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B11 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/LxcAePXH"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-07",
+   "pass": "2",
+   "week": 12,
+   "label": "Round 2 · Against 1.Nf3 and 1.c4 · B11",
+   "title": "B11: puzzles and threats",
+   "planChapter": "https://lichess.org/study/VguozjOn/Q3C5mcUv",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B11 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/LxcAePXH"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-08",
+   "pass": "2",
+   "week": 12,
+   "label": "Round 2 · Against 1.Nf3 and 1.c4 · B11",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/VguozjOn/8O7lSeNl",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB01, rook and minor-piece endings (Black): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/7HL70YkR"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "pass": "2",
+   "week": 13,
+   "label": "Map week after round 2",
+   "title": "Map week: game",
+   "planChapter": "https://lichess.org/study/VguozjOn/QKs44ZRi",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-12",
+   "pass": "2",
+   "week": 13,
+   "label": "Map week after round 2",
+   "title": "Map week: count your “where” answers",
+   "planChapter": "https://lichess.org/study/VguozjOn/lTNIklai",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Count your notebook lines since the last map week: opening, middlegame, endgame or a combination. Tell Dad which stage cost the most",
+     "minutes": 15,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Replay the seven section overviews in the Opening study",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/WVN7sc9A/5AlELlyX"
+      },
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/WVN7sc9A/JMUGO7hU"
+      },
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/WVN7sc9A/Dvo98Jtw"
+      },
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/WVN7sc9A/PvGyImv0"
+      },
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/WVN7sc9A/s0fYlHmv"
+      },
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/WVN7sc9A/heyqi2kh"
+      },
+      {
+       "label": "Chapter 25",
+       "url": "https://lichess.org/study/WVN7sc9A/W4Plz2rl"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-13",
+   "pass": "2",
+   "week": 13,
+   "label": "Map week after round 2",
+   "title": "Map week: test B03",
+   "planChapter": "https://lichess.org/study/VguozjOn/QGjVl2hP",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B03: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/cRDlvRPz"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-14",
+   "pass": "2",
+   "week": 13,
+   "label": "Map week after round 2",
+   "title": "Map week: test W10",
+   "planChapter": "https://lichess.org/study/VguozjOn/tFKeN2xw",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W10: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/RhnpmWhn"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-15",
+   "pass": "2",
+   "week": 13,
+   "label": "Map week after round 2",
+   "title": "Map week: test B11",
+   "planChapter": "https://lichess.org/study/VguozjOn/5YOmNsPq",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B11: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/LxcAePXH"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "pass": "2",
+   "week": 14,
+   "label": "Round 3 · Open Games, as White · W06",
+   "title": "W06: game",
+   "planChapter": "https://lichess.org/study/VguozjOn/Vk9fSz8x",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-19",
+   "pass": "2",
+   "week": 14,
+   "label": "Round 3 · Open Games, as White · W06",
+   "title": "W06: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/VguozjOn/KYL9wt1l",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W06. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 5",
+       "url": "https://lichess.org/study/WVN7sc9A/vyQ801KX"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W06: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 3",
+       "url": "https://lichess.org/study/TgFf2096/F0rGXHBf"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-20",
+   "pass": "2",
+   "week": 14,
+   "label": "Round 3 · Open Games, as White · W06",
+   "title": "W06: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/VguozjOn/3DVJrufp",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W06 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/ppp2ppp/8/3p4/3Pn3/5N2/PPP2PPP/RNBQKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W06 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/Z7Qq5PKz"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-21",
+   "pass": "2",
+   "week": 14,
+   "label": "Round 3 · Open Games, as White · W06",
+   "title": "W06: puzzles and threats",
+   "planChapter": "https://lichess.org/study/VguozjOn/8zevir9N",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W06 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/Z7Qq5PKz"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-22",
+   "pass": "2",
+   "week": 14,
+   "label": "Round 3 · Open Games, as White · W06",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/VguozjOn/YWuiUQYT",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB01, rook and minor-piece endings (Black): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/7HL70YkR"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "pass": "2",
+   "week": 15,
+   "label": "Round 3 · Open Games, as Black · B07",
+   "title": "B07: game",
+   "planChapter": "https://lichess.org/study/VguozjOn/pbj2ESwU",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B07 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/rWIK4PNS"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-26",
+   "pass": "2",
+   "week": 15,
+   "label": "Round 3 · Open Games, as Black · B07",
+   "title": "B07: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/VguozjOn/huCyzWpf",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B07. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 4",
+       "url": "https://lichess.org/study/WVN7sc9A/aLy4Hj3a"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B07: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/TgFf2096/rWIK4PNS"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-27",
+   "pass": "2",
+   "week": 15,
+   "label": "Round 3 · Open Games, as Black · B07",
+   "title": "B07: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/VguozjOn/JNrA2irG",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B07 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bq1rk1/p1p2ppp/5n2/3p4/1b6/2NB4/PPP2PPP/R1BQ1RK1%20w%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B07 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/G04dAMaW"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-28",
+   "pass": "2",
+   "week": 15,
+   "label": "Round 3 · Open Games, as Black · B07",
+   "title": "B07: puzzles and threats",
+   "planChapter": "https://lichess.org/study/VguozjOn/FvEbePbM",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B07 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/G04dAMaW"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "pass": "2",
+   "week": 15,
+   "label": "Round 3 · Open Games, as Black · B07",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/VguozjOn/YLC11Ddx",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW02, queen and minor-piece endings (White): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/txdxNdB2"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-02",
+   "pass": "2",
+   "week": 16,
+   "label": "Round 3 · Sicilian · W07",
+   "title": "W07: game",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/fBXmspV5",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-03",
+   "pass": "2",
+   "week": 16,
+   "label": "Round 3 · Sicilian · W07",
+   "title": "W07: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/pTypZ968",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W07. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 11",
+       "url": "https://lichess.org/study/WVN7sc9A/l4cm29Rd"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W07: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/TgFf2096/NG99DFIO"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-04",
+   "pass": "2",
+   "week": 16,
+   "label": "Round 3 · Sicilian · W07",
+   "title": "W07: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/YjAV7Kx9",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W07 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W07 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/SiXE7jC2"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-05",
+   "pass": "2",
+   "week": 16,
+   "label": "Round 3 · Sicilian · W07",
+   "title": "W07: puzzles and threats",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/OPnljMzz",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W07 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/SiXE7jC2"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-06",
+   "pass": "2",
+   "week": 16,
+   "label": "Round 3 · Sicilian · W07",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/RYMk8SiE",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW02, queen and minor-piece endings (White): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/txdxNdB2"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-09",
+   "pass": "2",
+   "week": 17,
+   "label": "Round 3 · Indian Defences · B05",
+   "title": "B05: game",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/cSgdJtfI",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B05 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/zKngaATn"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-10",
+   "pass": "2",
+   "week": 17,
+   "label": "Round 3 · Indian Defences · B05",
+   "title": "B05: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/m1wqAJfC",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B05. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 7",
+       "url": "https://lichess.org/study/WVN7sc9A/DYBa9SD0"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B05: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 18",
+       "url": "https://lichess.org/study/TgFf2096/zKngaATn"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-11",
+   "pass": "2",
+   "week": 17,
+   "label": "Round 3 · Indian Defences · B05",
+   "title": "B05: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/R1ylojDl",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B05 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/ppp2ppp/5n2/3p4/1b1P4/2NBP3/PP3PPP/R1BQK1NR%20w%20KQ%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B05 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/MA6nytSr"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-12",
+   "pass": "2",
+   "week": 17,
+   "label": "Round 3 · Indian Defences · B05",
+   "title": "B05: puzzles and threats",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/nRS4nOxY",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B05 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/MA6nytSr"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-13",
+   "pass": "2",
+   "week": 17,
+   "label": "Round 3 · Indian Defences · B05",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/bvkAg6uY",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB02, queen and minor-piece endings (Black): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/rx0z7Ybm"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-16",
+   "pass": "2",
+   "week": 18,
+   "label": "Round 3 · French and Caro-Kann · W14",
+   "title": "W14: game",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/0ywnEgrC",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-17",
+   "pass": "2",
+   "week": 18,
+   "label": "Round 3 · French and Caro-Kann · W14",
+   "title": "W14: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/qx65sOQI",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W14. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 19",
+       "url": "https://lichess.org/study/WVN7sc9A/r3cFPAmU"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W14: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 23",
+       "url": "https://lichess.org/study/TgFf2096/QeHuR1DR"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-18",
+   "pass": "2",
+   "week": 18,
+   "label": "Round 3 · French and Caro-Kann · W14",
+   "title": "W14: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/u3dQ34YI",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W14 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqkb1r/pppn1ppp/4pn2/8/3PN3/5N2/PPP2PPP/R1BQKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W14 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/6kQen65T"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-19",
+   "pass": "2",
+   "week": 18,
+   "label": "Round 3 · French and Caro-Kann · W14",
+   "title": "W14: puzzles and threats",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/Ag0rUeNV",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W14 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/6kQen65T"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-20",
+   "pass": "2",
+   "week": 18,
+   "label": "Round 3 · French and Caro-Kann · W14",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/3ceqfnMJ",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB02, queen and minor-piece endings (Black): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/rx0z7Ybm"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-23",
+   "pass": "2",
+   "week": 19,
+   "label": "Round 3 · Against 1.Nf3 and 1.c4 · B12",
+   "title": "B12: game",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/N2z9fiVd",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B12 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/e9YZrJ6i"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-24",
+   "pass": "2",
+   "week": 19,
+   "label": "Round 3 · Against 1.Nf3 and 1.c4 · B12",
+   "title": "B12: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/D8Ic2cQr",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B12. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 21",
+       "url": "https://lichess.org/study/WVN7sc9A/RBChZOcL"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B12: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 26",
+       "url": "https://lichess.org/study/TgFf2096/e9YZrJ6i"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-25",
+   "pass": "2",
+   "week": 19,
+   "label": "Round 3 · Against 1.Nf3 and 1.c4 · B12",
+   "title": "B12: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/GCTelZub",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B12 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rn1qkbnr/ppp2ppp/4p3/3p1b2/8/1P1P1N2/PBP1PPPP/RN1QKB1R%20b%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B12 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/IiBBRJsO"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-26",
+   "pass": "2",
+   "week": 19,
+   "label": "Round 3 · Against 1.Nf3 and 1.c4 · B12",
+   "title": "B12: puzzles and threats",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/tc4WpxSw",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B12 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/IiBBRJsO"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-27",
+   "pass": "2",
+   "week": 19,
+   "label": "Round 3 · Against 1.Nf3 and 1.c4 · B12",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/D7JMbsyk",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB03, rook endings (Black): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/amt83xCj"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-30",
+   "pass": "2",
+   "week": 20,
+   "label": "Round 4 · Open Games, as White · W08",
+   "title": "W08: game",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/M1ohr0th",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-05-31",
+   "pass": "2",
+   "week": 20,
+   "label": "Round 4 · Open Games, as White · W08",
+   "title": "W08: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/ycg5Tn4Y/902pOREJ",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W08. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/WVN7sc9A/erRQqqPp"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W08: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 4",
+       "url": "https://lichess.org/study/TgFf2096/qWT71gMJ"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-01",
+   "pass": "2",
+   "week": 20,
+   "label": "Round 4 · Open Games, as White · W08",
+   "title": "W08: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/n30T7X0L/OfaycSqz",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W08 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/2p1bppp/p2p1n2/1p2p3/3PP3/1BP2N1P/PP3PP1/RNBQR1K1%20b%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W08 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/knSYznt0"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-02",
+   "pass": "2",
+   "week": 20,
+   "label": "Round 4 · Open Games, as White · W08",
+   "title": "W08: puzzles and threats",
+   "planChapter": "https://lichess.org/study/n30T7X0L/WmkZLgYy",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W08 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/knSYznt0"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-03",
+   "pass": "2",
+   "week": 20,
+   "label": "Round 4 · Open Games, as White · W08",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/n30T7X0L/pPOg2wAj",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB03, rook endings (Black): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/amt83xCj"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-06",
+   "pass": "2",
+   "week": 21,
+   "label": "Round 4 · Open Games, as Black · B08",
+   "title": "B08: game",
+   "planChapter": "https://lichess.org/study/n30T7X0L/6QFyhyjQ",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B08 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/dtI03vA8"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-07",
+   "pass": "2",
+   "week": 21,
+   "label": "Round 4 · Open Games, as Black · B08",
+   "title": "B08: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/n30T7X0L/0lMpVmoA",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B08. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 4",
+       "url": "https://lichess.org/study/WVN7sc9A/aLy4Hj3a"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B08: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 11",
+       "url": "https://lichess.org/study/TgFf2096/dtI03vA8"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-08",
+   "pass": "2",
+   "week": 21,
+   "label": "Round 4 · Open Games, as Black · B08",
+   "title": "B08: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/n30T7X0L/XqFgBJNv",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B08 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqkbnr/pppp1ppp/2n5/8/3NP3/8/PPP2PPP/RNBQKB1R%20b%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B08 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/5AqS0pvj"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-09",
+   "pass": "2",
+   "week": 21,
+   "label": "Round 4 · Open Games, as Black · B08",
+   "title": "B08: puzzles and threats",
+   "planChapter": "https://lichess.org/study/n30T7X0L/3lbU3bfg",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B08 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/5AqS0pvj"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-10",
+   "pass": "2",
+   "week": 21,
+   "label": "Round 4 · Open Games, as Black · B08",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/n30T7X0L/0cd0uHve",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW03, rook endings (White): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/nLaHkWke"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-13",
+   "pass": "2",
+   "week": 22,
+   "label": "Round 4 · Sicilian · W09",
+   "title": "W09: game",
+   "planChapter": "https://lichess.org/study/n30T7X0L/P3KB2RO5",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-14",
+   "pass": "2",
+   "week": 22,
+   "label": "Round 4 · Sicilian · W09",
+   "title": "W09: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/n30T7X0L/14gKVqEN",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W09. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 12",
+       "url": "https://lichess.org/study/WVN7sc9A/YQBCUU1E"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W09: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 15",
+       "url": "https://lichess.org/study/TgFf2096/g7ymWjIe"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-15",
+   "pass": "2",
+   "week": 22,
+   "label": "Round 4 · Sicilian · W09",
+   "title": "W09: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/n30T7X0L/cxoCW0oi",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W09 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1b1kbnr/ppqp1ppp/2n1p3/8/3NP3/2N5/PPP2PPP/R1BQKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W09 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/cB5gKia3"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-16",
+   "pass": "2",
+   "week": 22,
+   "label": "Round 4 · Sicilian · W09",
+   "title": "W09: puzzles and threats",
+   "planChapter": "https://lichess.org/study/n30T7X0L/Xzfnt9s5",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W09 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/cB5gKia3"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-17",
+   "pass": "2",
+   "week": 22,
+   "label": "Round 4 · Sicilian · W09",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/n30T7X0L/ehkDc8Mc",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW03, rook endings (White): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/nLaHkWke"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-20",
+   "pass": "2",
+   "week": 23,
+   "label": "Round 4 · Indian Defences · B06",
+   "title": "B06: game",
+   "planChapter": "https://lichess.org/study/n30T7X0L/rE4axhYG",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B06 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/Oj6m3Cn2"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-21",
+   "pass": "2",
+   "week": 23,
+   "label": "Round 4 · Indian Defences · B06",
+   "title": "B06: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/n30T7X0L/iilfp5Ly",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B06. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 7",
+       "url": "https://lichess.org/study/WVN7sc9A/DYBa9SD0"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B06: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 19",
+       "url": "https://lichess.org/study/TgFf2096/Oj6m3Cn2"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-22",
+   "pass": "2",
+   "week": 23,
+   "label": "Round 4 · Indian Defences · B06",
+   "title": "B06: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/n30T7X0L/oKgVCnqf",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B06 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/6P1/PP2PP1P/RNBQKBNR%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B06 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/gjoT4cm5"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-23",
+   "pass": "2",
+   "week": 23,
+   "label": "Round 4 · Indian Defences · B06",
+   "title": "B06: puzzles and threats",
+   "planChapter": "https://lichess.org/study/n30T7X0L/1usNpi19",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B06 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/gjoT4cm5"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-24",
+   "pass": "2",
+   "week": 23,
+   "label": "Round 4 · Indian Defences · B06",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/n30T7X0L/6FiwxvDd",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB04, bishop and knight endings (Black): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/2Rz8YpdQ"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-27",
+   "pass": "2",
+   "week": 24,
+   "label": "Round 4 · Against 1.Nf3 and 1.c4 · B13",
+   "title": "B13: game",
+   "planChapter": "https://lichess.org/study/n30T7X0L/FJ2QJ9Qu",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-28",
+   "pass": "2",
+   "week": 24,
+   "label": "Round 4 · Against 1.Nf3 and 1.c4 · B13",
+   "title": "B13: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/n30T7X0L/F7ZSweOM",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B13. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 23",
+       "url": "https://lichess.org/study/WVN7sc9A/ustX0UIg"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B13: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 27",
+       "url": "https://lichess.org/study/TgFf2096/YyI5DhQ0"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-29",
+   "pass": "2",
+   "week": 24,
+   "label": "Round 4 · Against 1.Nf3 and 1.c4 · B13",
+   "title": "B13: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/n30T7X0L/xP9zUzT7",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B13 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r2qkbnr/pppn1ppp/4p3/3p3b/8/1P1PPN1P/PBP2PP1/RN1QKB1R%20b%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B13 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/GCFWU4Ui"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-06-30",
+   "pass": "2",
+   "week": 24,
+   "label": "Round 4 · Against 1.Nf3 and 1.c4 · B13",
+   "title": "B13: puzzles and threats",
+   "planChapter": "https://lichess.org/study/n30T7X0L/IIX0DKfY",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B13 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/GCFWU4Ui"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-01",
+   "pass": "2",
+   "week": 24,
+   "label": "Round 4 · Against 1.Nf3 and 1.c4 · B13",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/607lHiyg/ELtxP6qA",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB04, bishop and knight endings (Black): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/2Rz8YpdQ"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-04",
+   "pass": "2",
+   "week": 25,
+   "label": "Map week after round 4",
+   "title": "Map week: game",
+   "planChapter": "https://lichess.org/study/607lHiyg/1BubdTrU",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-05",
+   "pass": "2",
+   "week": 25,
+   "label": "Map week after round 4",
+   "title": "Map week: count your “where” answers",
+   "planChapter": "https://lichess.org/study/607lHiyg/prlZWtF6",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Count your notebook lines since the last map week: opening, middlegame, endgame or a combination. Tell Dad which stage cost the most",
+     "minutes": 15,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Replay the seven section overviews in the Opening study",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/WVN7sc9A/5AlELlyX"
+      },
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/WVN7sc9A/JMUGO7hU"
+      },
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/WVN7sc9A/Dvo98Jtw"
+      },
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/WVN7sc9A/PvGyImv0"
+      },
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/WVN7sc9A/s0fYlHmv"
+      },
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/WVN7sc9A/heyqi2kh"
+      },
+      {
+       "label": "Chapter 25",
+       "url": "https://lichess.org/study/WVN7sc9A/W4Plz2rl"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-06",
+   "pass": "2",
+   "week": 25,
+   "label": "Map week after round 4",
+   "title": "Map week: test W09",
+   "planChapter": "https://lichess.org/study/607lHiyg/fIJ88LNR",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W09: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/cB5gKia3"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-07",
+   "pass": "2",
+   "week": 25,
+   "label": "Map week after round 4",
+   "title": "Map week: test B06",
+   "planChapter": "https://lichess.org/study/607lHiyg/upsEnR9A",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B06: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/gjoT4cm5"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-08",
+   "pass": "2",
+   "week": 25,
+   "label": "Map week after round 4",
+   "title": "Map week: test B13",
+   "planChapter": "https://lichess.org/study/607lHiyg/8sdG06Z2",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B13: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/GCFWU4Ui"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-11",
+   "pass": "2",
+   "week": 26,
+   "label": "Round 5 · Open Games, as White · W11",
+   "title": "W11: game",
+   "planChapter": "https://lichess.org/study/607lHiyg/V93XuC8g",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of W11 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/scg2QCNV"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-12",
+   "pass": "2",
+   "week": 26,
+   "label": "Round 5 · Open Games, as White · W11",
+   "title": "W11: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/607lHiyg/uLSz0Gvi",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W11. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/WVN7sc9A/erRQqqPp"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W11: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 5",
+       "url": "https://lichess.org/study/TgFf2096/scg2QCNV"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-13",
+   "pass": "2",
+   "week": 26,
+   "label": "Round 5 · Open Games, as White · W11",
+   "title": "W11: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/607lHiyg/2k5Fr6co",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W11 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqkb1r/2p2ppp/p1n5/1p1pP3/4n3/1B3N2/PPP2PPP/RNBQ1RK1%20b%20kq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W11 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/kncDD5Uc"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-14",
+   "pass": "2",
+   "week": 26,
+   "label": "Round 5 · Open Games, as White · W11",
+   "title": "W11: puzzles and threats",
+   "planChapter": "https://lichess.org/study/607lHiyg/wraS7rfM",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W11 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/kncDD5Uc"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-15",
+   "pass": "2",
+   "week": 26,
+   "label": "Round 5 · Open Games, as White · W11",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/607lHiyg/4YlzBGJ0",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW04, queen and rook endings (White): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/c9evCtfc"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-18",
+   "pass": "2",
+   "week": 27,
+   "label": "Round 5 · Indian Defences · B09",
+   "title": "B09: game",
+   "planChapter": "https://lichess.org/study/607lHiyg/WzNAQmDT",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-19",
+   "pass": "2",
+   "week": 27,
+   "label": "Round 5 · Indian Defences · B09",
+   "title": "B09: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/607lHiyg/qQWyAFfn",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to B09. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 7",
+       "url": "https://lichess.org/study/WVN7sc9A/DYBa9SD0"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B09: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/TgFf2096/PN3yDngo"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-20",
+   "pass": "2",
+   "week": 27,
+   "label": "Round 5 · Indian Defences · B09",
+   "title": "B09: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/607lHiyg/PgkGEAuN",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play B09 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bq1rk1/pp2bppp/4pn2/2n5/2B2B2/2N1PN2/PP3PPP/R2Q1RK1%20b%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of B09 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/6AnTFfBc"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-21",
+   "pass": "2",
+   "week": 27,
+   "label": "Round 5 · Indian Defences · B09",
+   "title": "B09: puzzles and threats",
+   "planChapter": "https://lichess.org/study/607lHiyg/b8dQMvFG",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of B09 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/6AnTFfBc"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-22",
+   "pass": "2",
+   "week": 27,
+   "label": "Round 5 · Indian Defences · B09",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/607lHiyg/AnlxsKBf",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW04, queen and rook endings (White): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/c9evCtfc"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-25",
+   "pass": "2",
+   "week": 28,
+   "label": "Round 6 · Open Games, as White · W12",
+   "title": "W12: game",
+   "planChapter": "https://lichess.org/study/607lHiyg/ZfYV5p4z",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of W12 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/E5nNj4UL"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-26",
+   "pass": "2",
+   "week": 28,
+   "label": "Round 6 · Open Games, as White · W12",
+   "title": "W12: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/607lHiyg/pUg7sbSl",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W12. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/WVN7sc9A/erRQqqPp"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W12: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/TgFf2096/E5nNj4UL"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-27",
+   "pass": "2",
+   "week": 28,
+   "label": "Round 6 · Open Games, as White · W12",
+   "title": "W12: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/607lHiyg/bCvf26P3",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W12 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r2qrbk1/1bp2ppp/p1np1n2/1p1Pp3/4P3/1BP2N1P/PP1N1PP1/R1BQR1K1%20b%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W12 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/YgL9cvMp"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-28",
+   "pass": "2",
+   "week": 28,
+   "label": "Round 6 · Open Games, as White · W12",
+   "title": "W12: puzzles and threats",
+   "planChapter": "https://lichess.org/study/607lHiyg/JXu40Mow",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W12 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/YgL9cvMp"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-29",
+   "pass": "2",
+   "week": 28,
+   "label": "Round 6 · Open Games, as White · W12",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/607lHiyg/AknQPc68",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB05, queen and rook endings (Black): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/u3ThCYYJ"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-01",
+   "pass": "2",
+   "week": 29,
+   "label": "Round 7 · Open Games, as White · W13",
+   "title": "W13: game",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/zJItobeV",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-02",
+   "pass": "2",
+   "week": 29,
+   "label": "Round 7 · Open Games, as White · W13",
+   "title": "W13: from the opening to the structure",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/6FfYNk5c",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Opening: the chapters that lead to W13. Replay them, both sides' moves, saying the reason for each",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/WVN7sc9A/erRQqqPp"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W13: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Chapter 7",
+       "url": "https://lichess.org/study/TgFf2096/x6JrvJmr"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-03",
+   "pass": "2",
+   "week": 29,
+   "label": "Round 7 · Open Games, as White · W13",
+   "title": "W13: play it, then puzzles",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/bGBoaJVi",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Play W13 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkbnr/ppp2ppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R%20b%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Core puzzles of W13 in its Lichess study: start",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/sqqbku5y"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-04",
+   "pass": "2",
+   "week": 29,
+   "label": "Round 7 · Open Games, as White · W13",
+   "title": "W13: puzzles and threats",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/nlOVdFXY",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Core puzzles of W13 in its Lichess study: finish",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/sqqbku5y"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-05",
+   "pass": "2",
+   "week": 29,
+   "label": "Round 7 · Open Games, as White · W13",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/QdPe3ZGN",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EB05, queen and rook endings (Black): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/u3ThCYYJ"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-08",
+   "pass": "2",
+   "week": 30,
+   "label": "Map week after round 7",
+   "title": "Map week: game",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/8osBYOD0",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-09",
+   "pass": "2",
+   "week": 30,
+   "label": "Map week after round 7",
+   "title": "Map week: count your “where” answers",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/5UhzhOMN",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Count your notebook lines since the last map week: opening, middlegame, endgame or a combination. Tell Dad which stage cost the most",
+     "minutes": 15,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Replay the seven section overviews in the Opening study",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/WVN7sc9A/5AlELlyX"
+      },
+      {
+       "label": "Chapter 6",
+       "url": "https://lichess.org/study/WVN7sc9A/JMUGO7hU"
+      },
+      {
+       "label": "Chapter 10",
+       "url": "https://lichess.org/study/WVN7sc9A/Dvo98Jtw"
+      },
+      {
+       "label": "Chapter 14",
+       "url": "https://lichess.org/study/WVN7sc9A/PvGyImv0"
+      },
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/WVN7sc9A/s0fYlHmv"
+      },
+      {
+       "label": "Chapter 20",
+       "url": "https://lichess.org/study/WVN7sc9A/heyqi2kh"
+      },
+      {
+       "label": "Chapter 25",
+       "url": "https://lichess.org/study/WVN7sc9A/W4Plz2rl"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-10",
+   "pass": "2",
+   "week": 30,
+   "label": "Map week after round 7",
+   "title": "Map week: test B09",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/DGD1vHZT",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B09: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/6AnTFfBc"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-11",
+   "pass": "2",
+   "week": 30,
+   "label": "Map week after round 7",
+   "title": "Map week: test W12",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/Ire5DjQq",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W12: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/YgL9cvMp"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-12",
+   "pass": "2",
+   "week": 30,
+   "label": "Map week after round 7",
+   "title": "Map week: test W13",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/3F1bJHhl",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W13: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/sqqbku5y"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-15",
+   "pass": "2",
+   "week": 31,
+   "label": "Open week · Pass 3 · W01",
+   "title": "W01: game",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/zuBdBrwP",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-16",
+   "pass": "2",
+   "week": 31,
+   "label": "Open week · Pass 3 · W01",
+   "title": "W01: what went wrong here?",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/gY2SoTw4",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with W01",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W01: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 12",
+       "url": "https://lichess.org/study/TgFf2096/gGCLuTdo"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W01 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqkb1r/pp3ppp/2nppn2/6B1/3NP3/2N5/PPP2PPP/R2QKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-17",
+   "pass": "2",
+   "week": 31,
+   "label": "Open week · Pass 3 · W01",
+   "title": "W01: test",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/kagbtJGF",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W01: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/9NxvOaVa"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-18",
+   "pass": "2",
+   "week": 31,
+   "label": "Open week · Pass 3 · W01",
+   "title": "W01: threats",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/vtfe96WW",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-19",
+   "pass": "2",
+   "week": 31,
+   "label": "Open week · Pass 3 · W01",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/tMrSqKbV",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW05, bishop and knight endings (White): read the family page, then start its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/Qa4oEIBa"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-22",
+   "pass": "2",
+   "week": 32,
+   "label": "Open week · Pass 3 · B01",
+   "title": "B01: game",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/64Nu801P",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B01 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/5mQYagcO"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-23",
+   "pass": "2",
+   "week": 32,
+   "label": "Open week · Pass 3 · B01",
+   "title": "B01: what went wrong here?",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/r4BfKaYX",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with B01",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B01: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 8",
+       "url": "https://lichess.org/study/TgFf2096/5mQYagcO"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play B01 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-24",
+   "pass": "2",
+   "week": 32,
+   "label": "Open week · Pass 3 · B01",
+   "title": "B01: test",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/vr9qSeCg",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B01: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/O03K3lfO"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-25",
+   "pass": "2",
+   "week": 32,
+   "label": "Open week · Pass 3 · B01",
+   "title": "B01: threats",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/bPeS1Pa5",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-26",
+   "pass": "2",
+   "week": 32,
+   "label": "Open week · Pass 3 · B01",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/cUHSLFQu",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Endgame family EW05, bishop and knight endings (White): finish its core puzzles in the Lichess study",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/Qa4oEIBa"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-29",
+   "pass": "2",
+   "week": 33,
+   "label": "Open week · Pass 3 · W02",
+   "title": "W02: game",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/ZtpmeTcM",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-30",
+   "pass": "2",
+   "week": 33,
+   "label": "Open week · Pass 3 · W02",
+   "title": "W02: what went wrong here?",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/W66WCOCa",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with W02",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W02: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 13",
+       "url": "https://lichess.org/study/TgFf2096/PrHH3uWe"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W02 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/1p3ppp/p2p1n2/4p3/3NP3/2N1B3/PPP2PPP/R2QKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-31",
+   "pass": "2",
+   "week": 33,
+   "label": "Open week · Pass 3 · W02",
+   "title": "W02: test",
+   "planChapter": "https://lichess.org/study/rV9AD3P6/7pdbl4oe",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W02: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/AsuWDlYM"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-01",
+   "pass": "2",
+   "week": 33,
+   "label": "Open week · Pass 3 · W02",
+   "title": "W02: threats",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/sfMcJexh",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-02",
+   "pass": "2",
+   "week": 33,
+   "label": "Open week · Pass 3 · W02",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/w44lA9GL",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw, set 1: find the saving move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/HOz7M5YD"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-05",
+   "pass": "2",
+   "week": 34,
+   "label": "Open week · Pass 3 · W03",
+   "title": "W03: game",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/QXCITEti",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of W03 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/2NwK4kPE"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-06",
+   "pass": "2",
+   "week": 34,
+   "label": "Open week · Pass 3 · W03",
+   "title": "W03: what went wrong here?",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/bVLPM8HT",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with W03",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W03: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 1",
+       "url": "https://lichess.org/study/TgFf2096/2NwK4kPE"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W03 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1B1P1N2/PPP2PPP/RNBQ1RK1%20w%20kq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-07",
+   "pass": "2",
+   "week": 34,
+   "label": "Open week · Pass 3 · W03",
+   "title": "W03: test",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/j0cnIIgz",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W03: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/iT81qPpp"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-08",
+   "pass": "2",
+   "week": 34,
+   "label": "Open week · Pass 3 · W03",
+   "title": "W03: threats",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/xHloJQuJ",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-09",
+   "pass": "2",
+   "week": 34,
+   "label": "Open week · Pass 3 · W03",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/Pb0jqVJI",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw, set 2: find the saving move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/xTeCs09T"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-12",
+   "pass": "2",
+   "week": 35,
+   "label": "Open week · Pass 3 · B02",
+   "title": "B02: game",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/ptpJk4dM",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-13",
+   "pass": "2",
+   "week": 35,
+   "label": "Open week · Pass 3 · B02",
+   "title": "B02: what went wrong here?",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/m8WIk9Q2",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with B02",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B02: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 16",
+       "url": "https://lichess.org/study/TgFf2096/EZjOou6N"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play B02 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/ppp1bppp/4pn2/8/2pP4/5NP1/PP2PPBP/RNBQ1RK1%20w%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-14",
+   "pass": "2",
+   "week": 35,
+   "label": "Open week · Pass 3 · B02",
+   "title": "B02: test",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/FLpNhUaa",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B02: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/eMd3kCMY"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-15",
+   "pass": "2",
+   "week": 35,
+   "label": "Open week · Pass 3 · B02",
+   "title": "B02: threats",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/vIudgzAj",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-16",
+   "pass": "2",
+   "week": 35,
+   "label": "Open week · Pass 3 · B02",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/9G3F16OR",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw: carry on with the set you have not finished",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/xTeCs09T"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-19",
+   "pass": "2",
+   "week": 36,
+   "label": "Open week · Pass 3 · W04",
+   "title": "W04: game",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/XqHX4VhU",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of W04 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/beVWp213"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-20",
+   "pass": "2",
+   "week": 36,
+   "label": "Open week · Pass 3 · W04",
+   "title": "W04: what went wrong here?",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/t9dB4TLO",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with W04",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W04: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 2",
+       "url": "https://lichess.org/study/TgFf2096/beVWp213"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W04 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqkb1r/ppp2ppp/2pn4/4P3/8/5N2/PPP2PPP/RNBQ1RK1%20b%20kq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-21",
+   "pass": "2",
+   "week": 36,
+   "label": "Open week · Pass 3 · W04",
+   "title": "W04: test",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/LhclrvEU",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W04: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/sbHXc0Aj"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-22",
+   "pass": "2",
+   "week": 36,
+   "label": "Open week · Pass 3 · W04",
+   "title": "W04: threats",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/BRw0BvAl",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-23",
+   "pass": "2",
+   "week": 36,
+   "label": "Open week · Pass 3 · W04",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/Z7NkswY3",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw: carry on with the set you have not finished",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/xTeCs09T"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-26",
+   "pass": "2",
+   "week": 37,
+   "label": "Open week · Pass 3 · W05",
+   "title": "W05: game",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/MeOzZI9S",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-27",
+   "pass": "2",
+   "week": 37,
+   "label": "Open week · Pass 3 · W05",
+   "title": "W05: what went wrong here?",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/yuN5jEX8",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with W05",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W05: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 21",
+       "url": "https://lichess.org/study/TgFf2096/q1SFIQ8I"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W05 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/pp1n1ppp/4p3/2ppP3/3P1P2/2N5/PPP3PP/R1BQKBNR%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-28",
+   "pass": "2",
+   "week": 37,
+   "label": "Open week · Pass 3 · W05",
+   "title": "W05: test",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/hxamQ9Hf",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W05: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/ur39blzO"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-29",
+   "pass": "2",
+   "week": 37,
+   "label": "Open week · Pass 3 · W05",
+   "title": "W05: threats",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/CL56MmuY",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-09-30",
+   "pass": "2",
+   "week": 37,
+   "label": "Open week · Pass 3 · W05",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/AZlo7PeJ/Gqk8tved",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw: carry on with the set you have not finished",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/xTeCs09T"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-03",
+   "pass": "2",
+   "week": 38,
+   "label": "Open week · Pass 3 · B03",
+   "title": "B03: game",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/Tq6HhJz3",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B03 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/un4CRVam"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-04",
+   "pass": "2",
+   "week": 38,
+   "label": "Open week · Pass 3 · B03",
+   "title": "B03: what went wrong here?",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/TkMbhJmv",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with B03",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B03: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 17",
+       "url": "https://lichess.org/study/TgFf2096/un4CRVam"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play B03 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/ppp1bppp/4pn2/3p4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R%20b%20KQ%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-05",
+   "pass": "2",
+   "week": 38,
+   "label": "Open week · Pass 3 · B03",
+   "title": "B03: test",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/PEEMBU14",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B03: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/cRDlvRPz"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-06",
+   "pass": "2",
+   "week": 38,
+   "label": "Open week · Pass 3 · B03",
+   "title": "B03: threats",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/oFAomJAC",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-07",
+   "pass": "2",
+   "week": 38,
+   "label": "Open week · Pass 3 · B03",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/QhG2VCSp",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw: carry on with the set you have not finished",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/xTeCs09T"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-10",
+   "pass": "2",
+   "week": 39,
+   "label": "Open week · Pass 3 · W06",
+   "title": "W06: game",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/7JuHhC83",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-11",
+   "pass": "2",
+   "week": 39,
+   "label": "Open week · Pass 3 · W06",
+   "title": "W06: what went wrong here?",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/OPf3iJmV",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with W06",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W06: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 3",
+       "url": "https://lichess.org/study/TgFf2096/F0rGXHBf"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W06 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbqkb1r/ppp2ppp/8/3p4/3Pn3/5N2/PPP2PPP/RNBQKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-12",
+   "pass": "2",
+   "week": 39,
+   "label": "Open week · Pass 3 · W06",
+   "title": "W06: test",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/uLbLZRBm",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W06: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/Z7Qq5PKz"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-13",
+   "pass": "2",
+   "week": 39,
+   "label": "Open week · Pass 3 · W06",
+   "title": "W06: threats",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/pS2n1iiH",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-14",
+   "pass": "2",
+   "week": 39,
+   "label": "Open week · Pass 3 · W06",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/hT2pRikC",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw: carry on with the set you have not finished",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/xTeCs09T"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-17",
+   "pass": "2",
+   "week": 40,
+   "label": "Open week · Pass 3 · B04",
+   "title": "B04: game",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/JmESdLm5",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B04 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/A5UwXdOG"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-18",
+   "pass": "2",
+   "week": 40,
+   "label": "Open week · Pass 3 · B04",
+   "title": "B04: what went wrong here?",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/lj2xG8lY",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with B04",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B04: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 9",
+       "url": "https://lichess.org/study/TgFf2096/A5UwXdOG"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play B04 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=rnbq1rk1/2p1bppp/p2p1n2/1p2p3/3PP3/1BP2N1P/PP3PP1/RNBQR1K1%20b%20-%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-19",
+   "pass": "2",
+   "week": 40,
+   "label": "Open week · Pass 3 · B04",
+   "title": "B04: test",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/kEEpSt81",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B04: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/JLTMjUpx"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-20",
+   "pass": "2",
+   "week": 40,
+   "label": "Open week · Pass 3 · B04",
+   "title": "B04: threats",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/z6CarX5Q",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-21",
+   "pass": "2",
+   "week": 40,
+   "label": "Open week · Pass 3 · B04",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/8wQEoO59",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw: carry on with the set you have not finished",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/xTeCs09T"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-24",
+   "pass": "2",
+   "week": 41,
+   "label": "Open week · Pass 3 · W01",
+   "title": "W01: game",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/h9pNnML6",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Rated rapid game on Lichess, 10 minutes + 5 seconds a move; then answer the four “where” questions about it",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/#hook"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-25",
+   "pass": "2",
+   "week": 41,
+   "label": "Open week · Pass 3 · W01",
+   "title": "W01: what went wrong here?",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/S0JqKEf2",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with W01",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure W01: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 12",
+       "url": "https://lichess.org/study/TgFf2096/gGCLuTdo"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play W01 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqkb1r/pp3ppp/2nppn2/6B1/3NP3/2N5/PPP2PPP/R2QKB1R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-26",
+   "pass": "2",
+   "week": 41,
+   "label": "Open week · Pass 3 · W01",
+   "title": "W01: test",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/TbjKANQm",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on W01: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/9NxvOaVa"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-27",
+   "pass": "2",
+   "week": 41,
+   "label": "Open week · Pass 3 · W01",
+   "title": "W01: threats",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/nFwJ9RNL",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-28",
+   "pass": "2",
+   "week": 41,
+   "label": "Open week · Pass 3 · W01",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/6uP40PaY",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw: carry on with the set you have not finished",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/xTeCs09T"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-10-31",
+   "pass": "2",
+   "week": 42,
+   "label": "Open week · Pass 3 · B01",
+   "title": "B01: game",
+   "planChapter": "https://lichess.org/study/LFsrlQ4P/8hUW7ctC",
+   "gameDay": true,
+   "tasks": [
+    {
+     "text": "Game at home against your sister, 10 minutes + 5 seconds a move, no scoresheet. Sparring: set up the starting position of B01 and play it from there, then swap sides; then answer the four “where” questions",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Structure chapter",
+       "url": "https://lichess.org/study/TgFf2096/5mQYagcO"
+      }
+     ],
+     "kind": "game"
+    }
+   ]
+  },
+  {
+   "date": "2027-11-01",
+   "pass": "2",
+   "week": 42,
+   "label": "Open week · Pass 3 · B01",
+   "title": "B01: what went wrong here?",
+   "planChapter": "https://lichess.org/study/zVBaTZVY/alw8m5DN",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Pass 3 starts with what your notebook says. If it names a stage or structure, work on that today; if not, go on with B01",
+     "minutes": 5,
+     "links": [],
+     "kind": "study"
+    },
+    {
+     "text": "Structure B01: read its chapter (breaks, castling, how it ends) and find each break on the board",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Chapter 8",
+       "url": "https://lichess.org/study/TgFf2096/5mQYagcO"
+      }
+     ],
+     "kind": "study"
+    },
+    {
+     "text": "Play B01 out from its starting position against the computer",
+     "minutes": 15,
+     "links": [
+      {
+       "label": "Open on Lichess",
+       "url": "https://lichess.org/?fen=r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R%20w%20KQkq%20-%200%201#ai"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  },
+  {
+   "date": "2027-11-02",
+   "pass": "2",
+   "week": 42,
+   "label": "Open week · Pass 3 · B01",
+   "title": "B01: test",
+   "planChapter": "https://lichess.org/study/zVBaTZVY/7tgLZ4BG",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Test yourself on B01: redo 20 of its core puzzles without looking at the names",
+     "minutes": 20,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/O03K3lfO"
+      }
+     ],
+     "kind": "puzzles"
+    },
+    {
+     "text": "Puzzles on Lichess, theme “Defensive move”: spot what is attacked before you move",
+     "minutes": 10,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/defensiveMove"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-11-03",
+   "pass": "2",
+   "week": 42,
+   "label": "Open week · Pass 3 · B01",
+   "title": "B01: threats",
+   "planChapter": "https://lichess.org/study/zVBaTZVY/NxotZJ8b",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Puzzles on Lichess, theme “Hanging piece”: spot what is attacked before you move",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the puzzles",
+       "url": "https://lichess.org/training/hangingPiece"
+      }
+     ],
+     "kind": "puzzles"
+    }
+   ]
+  },
+  {
+   "date": "2027-11-04",
+   "pass": "2",
+   "week": 42,
+   "label": "Open week · Pass 3 · B01",
+   "title": "Endgame Thursday",
+   "planChapter": "https://lichess.org/study/zVBaTZVY/gw9CGHQ9",
+   "gameDay": false,
+   "tasks": [
+    {
+     "text": "Hold the draw: carry on with the set you have not finished",
+     "minutes": 30,
+     "links": [
+      {
+       "label": "Open the study",
+       "url": "https://lichess.org/study/xTeCs09T"
+      }
+     ],
+     "kind": "study"
+    }
+   ]
+  }
+ ]
+}
