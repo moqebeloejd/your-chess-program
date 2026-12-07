@@ -417,8 +417,8 @@
       });
       return `<section class="card girl">
         <h2>${esc(g.display_name)}</h2>
-        <p class="stat"><b>${complete(g, thisWeek)}</b> of ${thisWeek.length} days complete this week</p>
-        <p class="stat"><b>${complete(g, past)}</b> of ${past.length} days complete since the start</p>
+        <p class="stat"><b>${complete(g, thisWeek)}</b> of ${thisWeek.length} ${thisWeek.length === 1 ? "day" : "days"} complete this week</p>
+        <p class="stat"><b>${complete(g, past)}</b> of ${past.length} ${past.length === 1 ? "day" : "days"} complete since the start</p>
         <h3>Latest puzzle scores</h3>
         ${scores.length ? `<ul>${scores.map((x) => `<li>${x.puzzles_right ?? "?"} of ${x.puzzles_total ?? "?"} · ${esc(shortDate(x.day))}</li>`).join("")}</ul>` : `<p class="muted small">None yet.</p>`}
         <h3>“Where” answers</h3>
